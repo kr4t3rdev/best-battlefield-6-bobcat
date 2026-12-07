@@ -195,7 +195,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Battlefield 6 · Updated 2026-12-06 · Shared under the MIT License*
+*Battlefield 6 · Updated 2026-12-07 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-06*
+*Last updated: 2026-12-07*
